@@ -1,7 +1,12 @@
 {
   "name": "eclub4u-exec-bots",
   "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
   "dependencies": {
-    "@google/genai": "^0.1.1"
+    "@google/genai": "^0.1.1",
+    "express": "^4.19.2"
   }
 }
